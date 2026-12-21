@@ -10,7 +10,7 @@ Crio para Fivem, e Crio Apps que me ajudam.
 
 * 🌍  I'm based in Brasil
 * ✉️  You can contact me at [eucone.dev@gmail.com](mailto:eucone.dev@gmail.com)
-* 🚀  I'm currently working on [Altar Plann](http://appaltar.vercel.app/)
+* 🚀  I'm currently working on [Decupa](https://decupa.euyuriadriel.com/)
 * 💬  Ask me about Apreciador de IAs que me ajudam a solucionar problemas.
 
 <p align="left">

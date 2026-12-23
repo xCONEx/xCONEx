@@ -9,6 +9,8 @@ Sou um videomaker que aprende programação com a ajuda das IAs. Crio para FiveM
 - 💬 Pode puxar papo sobre vídeo e sobre como usar IA para resolver problemas
 - ✉️ [eucone.dev@gmail.com](mailto:eucone.dev@gmail.com)
 
+<p align="center"><img src="assets/bots.svg" alt="Bots animados: gravando, editando, fazendo conta e renderizando" width="100%" /></p>
+
 ## 🚀 Projetos atuais
 
 ### 🎞️ [Decupa](https://decupa.euyuriadriel.com/)
@@ -16,6 +18,10 @@ Sou um videomaker que aprende programação com a ajuda das IAs. Crio para FiveM
 
 ### 💰 [FinanceFlow](https://usefinanceflow.com/)
 **Sistema financeiro para produtoras de vídeo.** Mostra quanto cobrar e quanto sobra de cada job, com calculadora de preço, contratos com assinatura digital, fluxo de caixa e o Flinn, um assessor de IA.
+
+## ✂️ Na timeline
+
+<p align="center"><img src="assets/timeline.svg" alt="Timeline de edição se montando: textos, B-roll, vídeo, legenda e trilha" width="100%" /></p>
 
 ## 🛠️ Ferramentas
 
@@ -28,7 +34,7 @@ Sou um videomaker que aprende programação com a ajuda das IAs. Crio para FiveM
 <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a>
 <a href="https://vitejs.dev/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a>
 <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36" /></a>
-<a href="https://ui.shadcn.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/shadcnui-colored-dark.svg" /><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/shadcnui-colored.svg" alt="shadcn/ui" title="shadcn/ui" width="36" height="36" /></picture></a>
+<a href="https://ui.shadcn.com/"><img src="assets/shadcn.svg" alt="shadcn/ui" title="shadcn/ui" width="36" height="36" /></a>
 <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a>
 <a href="https://supabase.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a>
 <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a>
@@ -62,3 +68,5 @@ Sou um videomaker que aprende programação com a ajuda das IAs. Crio para FiveM
 <a href="https://www.buymeacoffee.com/euconedev"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150" alt="Buy Me a Coffee" /></a>
 <a href="https://ko-fi.com/conedev"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150" alt="Ko-fi" /></a>
 </p>
+
+<sub>Bots feitos com <a href="https://github.com/DominikScholz/open-bot-avatar">open-bot-avatar</a> (MIT), de Dominik Scholz.</sub>
